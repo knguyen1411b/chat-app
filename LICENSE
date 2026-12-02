@@ -1,13 +1,21 @@
 MIT License
 
-Copyright (c) 2024 Khánh Nguyên
+Copyright (c) 2024 Khanh Nguyen
 
-Bằng giấy phép này, mọi người được phép sử dụng, sao chép, sửa đổi, hợp nhất, xuất bản và phân phối phần mềm này mà không bị hạn chế, bao gồm nhưng không giới hạn ở các quyền sau:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-- Sử dụng phần mềm cho bất kỳ mục đích nào.
-- Sao chép và phát tán phần mềm.
-- Sửa đổi phần mềm và phát hành các phiên bản sửa đổi.
-- Hợp nhất phần mềm với các phần mềm khác.
-- Xuất bản phần mềm.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-Phần mềm này được cung cấp "NHƯ ĐANG CÓ", không có bất kỳ bảo đảm nào, rõ ràng hoặc ngụ ý, bao gồm nhưng không giới hạn ở các bảo đảm về khả năng thương mại, sự phù hợp cho mục đích cụ thể và không vi phạm. Trong mọi trường hợp, tác giả hoặc chủ sở hữu bản quyền không chịu trách nhiệm về bất kỳ yêu cầu, thiệt hại hoặc trách nhiệm pháp lý nào, dù là trong hành động hợp đồng, sai phạm hay cách khác, phát sinh từ hoặc liên quan đến phần mềm này hoặc việc sử dụng hoặc các giao dịch khác liên quan đến phần mềm này.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
